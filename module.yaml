@@ -1,0 +1,5 @@
+schemaVersion: 1
+id: honor_ouc_controller
+name: 药丸的本地更新控制器
+summary: "开启Magic OS的“本地更新”功能，并提供一些附加功能，部分功能依赖元模块。"
+description: README.md

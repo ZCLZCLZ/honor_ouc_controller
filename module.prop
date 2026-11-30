@@ -1,0 +1,6 @@
+id=honor_ouc_controller
+name=药丸的本地更新控制器
+version=v1.0.0
+versionCode=52
+author=Github@ZCLZCLZ
+description=开启Magic OS的“本地更新”功能，并提供一些附加功能，部分功能依赖元模块。
